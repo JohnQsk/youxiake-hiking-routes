@@ -36,7 +36,9 @@ assert.ok(!html.index.includes('id="route-rows"'), "The homepage should link to 
 const availability = JSON.parse(await readFile(new URL("../data/weekend-availability.json", import.meta.url), "utf8"));
 const [, sm, sd] = availability.weekend.start.split("-").map(Number);
 const [, , ed] = availability.weekend.end.split("-").map(Number);
-const weekendLabel = `本周末 ${sm}/${sd}–${ed}`;
+const pad2 = (n) => String(n).padStart(2, "0");
+// Pages render dates zero-padded, same convention as app.js shortDate (e.g. 12/05–06).
+const weekendLabel = `本周末 ${pad2(sm)}/${pad2(sd)}–${pad2(ed)}`;
 
 assert.ok(html.beginner.includes('data-routes="./data/routes.json"'));
 assert.ok(html.beginner.includes('data-weekend="./data/weekend-availability.json"'));

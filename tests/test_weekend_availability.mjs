@@ -51,6 +51,6 @@ const advancedBookable = advancedIds.filter((id) => isBookable(availability.rout
 assert.ok(beginnerBookable.length + advancedBookable.length > 0, "at least one route should be bookable");
 
 console.log(
-  `PASS: weekend ${availability.weekend.start}/${availability.weekend.end} covers 37 routes; ` +
+  `PASS: weekend ${availability.weekend.start}/${availability.weekend.end} covers 38 routes; ` +
     `${beginnerBookable.length} beginner + ${advancedBookable.length} advanced bookable, ${empty} without departures.`,
 );

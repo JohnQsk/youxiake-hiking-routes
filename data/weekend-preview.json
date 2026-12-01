@@ -3,17 +3,17 @@
   "kind": "nearest_weekend_manual_snapshot",
   "route_id": "56151",
   "route_name": "天目秘境·大树王国",
-  "fetched_at": "2026-11-26T09:15:37+08:00",
+  "fetched_at": "2026-12-01T09:20:00+08:00",
   "complete": true,
   "source_url": "https://www.youxiake.com/lines.html?id=56151",
-  "source_method": "youxiake-go calendar query; official page badge checked with browser (2026-11-26: 11-28 成行, 11-29 可报名)",
+  "source_method": "youxiake-go calendar query (2026-12-01): 12-05 可报名, 12-06 可报名; 天气来自 Open-Meteo 网格预报，非景区入口精确预报",
   "days": [
     {
-      "date": "2026-11-28",
+      "date": "2026-12-05",
       "weekday": "周六",
-      "status_code": 3,
-      "status": "confirmed",
-      "status_label": "确定成行",
+      "status_code": 1,
+      "status": "available",
+      "status_label": "可报名",
       "price_cny": 185,
       "participant_count": null,
       "weather": {
@@ -24,18 +24,18 @@
         "grid_latitude": 30.404217,
         "grid_longitude": 119.47183,
         "grid_elevation_m": 1478,
-        "weather_code": 0,
-        "weather_label": "晴",
-        "temperature_min_c": -0.7,
-        "temperature_max_c": 7.2,
-        "precipitation_probability_max": 0,
-        "precipitation_sum_mm": 0.0,
-        "wind_speed_max_kmh": 19.3,
-        "source_url": "https://api.open-meteo.com/v1/forecast?latitude=30.39431&longitude=119.43292&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max&timezone=Asia%2FShanghai&start_date=2026-11-28&end_date=2026-11-29"
+        "weather_code": 1,
+        "weather_label": "晴间多云",
+        "temperature_min_c": 11,
+        "temperature_max_c": 18.9,
+        "precipitation_probability_max": 6,
+        "precipitation_sum_mm": 0,
+        "wind_speed_kmh": 16.1,
+        "source_url": "https://api.open-meteo.com/v1/forecast?latitude=30.39431&longitude=119.43292&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max&timezone=Asia%2FShanghai&start_date=2026-12-05&end_date=2026-12-06"
       }
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "weekday": "周日",
       "status_code": 1,
       "status": "available",
@@ -50,14 +50,14 @@
         "grid_latitude": 30.404217,
         "grid_longitude": 119.47183,
         "grid_elevation_m": 1478,
-        "weather_code": 0,
-        "weather_label": "晴",
-        "temperature_min_c": -3.6,
-        "temperature_max_c": 9.9,
-        "precipitation_probability_max": 0,
-        "precipitation_sum_mm": 0.0,
-        "wind_speed_max_kmh": 8.6,
-        "source_url": "https://api.open-meteo.com/v1/forecast?latitude=30.39431&longitude=119.43292&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max&timezone=Asia%2FShanghai&start_date=2026-11-28&end_date=2026-11-29"
+        "weather_code": 51,
+        "weather_label": "毛毛雨",
+        "temperature_min_c": 12.9,
+        "temperature_max_c": 19.6,
+        "precipitation_probability_max": 62,
+        "precipitation_sum_mm": 1.5,
+        "wind_speed_kmh": 17.8,
+        "source_url": "https://api.open-meteo.com/v1/forecast?latitude=30.39431&longitude=119.43292&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,precipitation_sum,wind_speed_10m_max&timezone=Asia%2FShanghai&start_date=2026-12-05&end_date=2026-12-06"
       }
     }
   ]

@@ -165,7 +165,7 @@ function weatherCell(route) {
     return cell;
   }
 
-  const date = state.weatherDate || "2026-11-07";
+  const date = state.weatherDate || "2026-12-05";
   const shortDate = date.slice(5).replace("-", "/");
   const link = node("a", "weather-link", `${shortDate} 周六 ↗`);
   link.href = weather.url;

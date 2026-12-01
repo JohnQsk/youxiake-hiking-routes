@@ -13,7 +13,7 @@
 
 ## 网站
 
-GitHub Pages：`https://johnqsk.github.io/youxiake-hiking-routes/`
+GitHub Pages：https://johnqsk.github.io/youxiake-hiking-routes/
 
 本地运行：
 

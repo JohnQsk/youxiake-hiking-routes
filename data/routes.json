@@ -464,11 +464,11 @@
           "key": "default",
           "label": "默认路线",
           "distance_km": 12,
-          "ascent_m": null,
-          "note": "距离来自具体行程；官方未写累计爬升"
+          "ascent_m": 480,
+          "note": "爬升 +480m、下降 400m 来自游侠客小程序截图（issue #2）；距离来自具体行程"
         }
       ],
-      "source_excerpt": "到达徒步起点开始，领队带大家热身好，开始全程12公里徒步。",
+      "source_excerpt": "到达徒步起点开始，领队带大家热身好，开始全程12公里徒步。小程序显示：徒步距离 ≈12KM，爬升下降 +480M/-400M。",
       "source_url": "https://www.youxiake.com/lines.html?id=30131",
       "checked_at": "2026-11-05"
     },
